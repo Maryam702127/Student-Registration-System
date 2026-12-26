@@ -1,0 +1,7 @@
+ Student Name  : Aseel
+ Student NationalID : 30405152648
+ Student Telephone Number : 01022929458
+Student Date Of Birth: 30405152648
+ Student  Address : Alex
+ Student Semester Enroled : 15/5/2004
+ Student Faculty : Engineering

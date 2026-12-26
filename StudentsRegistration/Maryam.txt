@@ -1,0 +1,6 @@
+Student Name : Maryam
+Student ID : 2205020
+ Student GPA : 3.999
+ Student Semester Enrolled : 2
+ Student Department : Cyber
+ Student Faculty : Computer Science
